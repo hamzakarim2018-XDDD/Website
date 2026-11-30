@@ -1,4 +1,11 @@
 {
+  "redirects": [
+    {
+      "source": "/mid2-excel",
+      "destination": "https://www.dropbox.com/scl/fi/mdn9z3evso15zbt57m6w5/Mid2_Excel_Task3_Solution.xlsx?rlkey=9fcv4d9uvet9uu6v1e5z4e2hh&st=p49ijt0z&dl=1",
+      "permanent": false
+    }
+  ],
   "headers": [
     {
       "source": "/archive/(.*)",
